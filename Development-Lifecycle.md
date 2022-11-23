@@ -21,7 +21,7 @@ Voor het ontwerpen van het kopje “Kleur” ben ik gaan kijken hoe andere bedri
 
 ***
 
-Voor de inhoud en structuur hebben we het voorbeeld van Decathlon gebruikt. Bekijk hier hun styleguide.: https://www.decathlon.design/726f8c765/p/71b8e3-decathlon-design-system
+Voor de inhoud en structuur hebben we het voorbeeld van Decathlon gebruikt. Bekijk hier hun styleguide: https://www.decathlon.design/726f8c765/p/71b8e3-decathlon-design-system
 
 Voor mijn kopje heb ik H2 gebruikt voor de titel en een aparte class gegeven, zodat de opmaak in CSS makkelijker kan worden gemergd met dat van de main. Ik heb de primaire en secundaire kleuren aangegeven. Ook heb ik een tabel gemaakt van kleurgebruik en aangegeven wat de waardes zijn.
 
